@@ -1,0 +1,1 @@
+configure(proj/@build/) update(exe{hello} lib{x}) clean

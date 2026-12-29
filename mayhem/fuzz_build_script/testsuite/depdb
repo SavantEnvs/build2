@@ -1,0 +1,8 @@
+depdb clear
+depdb string foo
+depdb hash $y
+for i: a b c
+  echo $i
+cat <<"EOI" | sed 's/a/b/'
+a$x
+EOI

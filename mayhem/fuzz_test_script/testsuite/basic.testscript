@@ -1,0 +1,13 @@
+: first
+:
+echo foo >foo
+
+: second
+{{
+  $* 'abc' >>EOO
+  abc
+  EOO
+  cat <<EOI | wc
+  x
+  EOI
+}}

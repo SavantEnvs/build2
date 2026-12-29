@@ -1,0 +1,7 @@
+echo foo >foo
+if ($x == 1)
+  cat <<EOI >=out
+  line
+  EOI
+else
+  rm -f $out

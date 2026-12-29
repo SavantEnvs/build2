@@ -1,0 +1,8 @@
+# .dockerignore for the commit-image build: keep the FULL repo (incl. .git) in the context.
+# build/ and out/ are NOT excluded: upstream's build/ holds the build2 build system files.
+*.o
+*.a
+*.so
+.DS_Store
+*.swp
+*~

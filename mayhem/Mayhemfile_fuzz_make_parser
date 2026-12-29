@@ -1,0 +1,9 @@
+project: savantenvs/build2
+target: fuzz_make_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_make_parser/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_make_parser
+    libfuzzer: true
+    timeout: 10

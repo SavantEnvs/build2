@@ -1,0 +1,9 @@
+project: savantenvs/build2
+target: fuzz_build_script
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_build_script/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_build_script
+    libfuzzer: true
+    timeout: 10
